@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portafolio & Blog Técnico | Currículum</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="#inicio" class="brand">Cristian Velasco</a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-links">
+          <li><a href="#sobre-mi">Perfil</a></li>
+          <li><a href="#proyectos">Bitácora / Proyectos</a></li>
+          <li><a href="#experiencia">Habilidades</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="btn-icon" aria-label="Cambiar tema">🌓</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Presentación -->
+    <section id="inicio" class="hero container">
+      <p class="badge">Ingeniería Mecatrónica · Desarrollo de Software · Hardware</p>
+      <h1>Bitácora Tecnica  </h1>
+      <p class="lead">
+        Este espacio funciona como mi currículum vivo: aquí documento problemas reales, arquitecturas, prototipos y resultados medibles.
+      </p>
+      <div class="hero-actions">
+        <a href="#proyectos" class="btn btn-primary">Ver bitácora de proyectos</a>
+        <a href="#contacto" class="btn btn-secondary">Contactar / Descargar CV</a>
+      </div>
+    </section>
+
+    <!-- Perfil profesional -->
+    <section id="sobre-mi" class="section container">
+      <h2>Perfil</h2>
+      <p>
+        Estudiante de Ingeniería Mecatrónica con enfoque práctico en diseño electrónico, control con microcontroladores, modelado CAD y desarrollo de software. Combino diagnóstico a nivel componente con desarrollo web y móvil para resolver necesidades técnicas de principio a fin.
+      </p>
+    </section>
+
+    <!-- Blog de proyectos (Casos de estudio) -->
+    <section id="proyectos" class="section container">
+      <div class="section-header">
+        <h2>Bitácora de Proyectos</h2>
+        <div class="filters" role="group" aria-label="Filtrar proyectos">
+          <button class="filter-btn active" data-filter="todos">Todos</button>
+          <button class="filter-btn" data-filter="software">Software</button>
+          <button class="filter-btn" data-filter="hardware">Hardware / Embebidos</button>
+          <button class="filter-btn" data-filter="cad">CAD / Manufactura</button>
+        </div>
+      </div>
+
+      <div id="posts-grid" class="posts-grid">
+        <!-- Se renderiza dinámicamente desde script.js -->
+      </div>
+    </section>
+
+<!-- Formación académica y habilidades -->
+    <section id="experiencia" class="section container">
+      <h2>Formación Académica y Habilidades</h2>
+
+      <div class="education-timeline">
+        <article class="edu-item">
+          <span class="edu-period">Actualidad</span>
+          <h3>Ingeniería Mecatrónica — Universidad Politécnica de Tulancingo (UPT)</h3>
+          <p>Cursando actualmente la carrera de ingeniería, enfocada en sistemas mecatrónicos, control, diseño mecánico, automatización y programación aplicada.</p>
+        </article>
+
+        <article class="edu-item">
+          <span class="edu-period">Formación Técnica</span>
+          <h3>Técnico en Mecatrónica — CBTis 179</h3>
+          <p>Formación técnica en mecatrónica con bases en electrónica, sistemas de control, mecánica y automatización.</p>
+        </article>
+
+        <article class="edu-item">
+          <span class="edu-period">Formación Técnica y Curso</span>
+          <h3>Técnico en Programación — ICO (Instituto de CompuInglés)</h3>
+          <p>Formación técnica en programación en ICO (Instituto de CompuInglés), complementada con curso de programación enfocado en lógica, desarrollo y resolución de problemas.</p>
+        </article>
+
+        <article class="edu-item">
+          <span class="edu-period">Educación Básica</span>
+          <h3>Secundaria 48 Japón</h3>
+          <p>Estudios de educación secundaria concluidos en Secundaria 48 Japón.</p>
+        </article>
+      </div>
+
+      <div class="skills-grid" style="margin-top: 1.5rem;">
+        <article class="card">
+          <h3>Software & Web</h3>
+          <p>C# / .NET MAUI, Python, HTML5, CSS3, JavaScript, Git/GitHub, Flask, integración de APIs y modelos locales.</p>
+        </article>
+        <article class="card">
+          <h3>Electrónica & Embebidos</h3>
+          <p>ESP32, Arduino, puentes H (L298N), sensores, gestión de baterías LiPo, diagnóstico con multímetro y fabricación de PCB por CNC.</p>
+        </article>
+        <article class="card">
+          <h3>Diseño & Sistemas</h3>
+          <p>SolidWorks, AutoCAD, Proteus, soporte técnico avanzado, armado de equipos y arquitectura de aplicaciones.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="section container">
+      <h2>Contacto</h2>
+      <p>¿Tienes un proyecto técnico, vacante o colaboración? Escríbeme directamente o revisa mi código.</p>
+      <div class="contact-box">
+        <form id="contact-form" class="contact-form">
+          <label>
+            Nombre
+            <input type="text" name="nombre" required placeholder="Tu nombre o empresa" />
+          </label>
+          <label>
+            Correo electrónico
+            <input type="email" name="email" required placeholder="correo@ejemplo.com" />
+          </label>
+          <label>
+            Mensaje
+            <textarea name="mensaje" rows="4" required placeholder="Cuéntame brevemente sobre el proyecto o vacante..."></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">Preparar correo</button>
+        </form>
+
+        <aside class="contact-links">
+          <h3>Enlaces directos</h3>
+          <ul>
+            <li><strong>GitHub:</strong> <a href="https://github.com/garfiet1" target="_blank" rel="noopener">github.com/garfiet1</a></li>
+            <li><strong>Ubicación:</strong> Tulancingo, Hidalgo, México</li>
+            <li><strong>CV tradicional:</strong> <a href="#" onclick="window.print(); return false;">Imprimir / Guardar como PDF</a></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal de lectura del artículo -->
+  <dialog id="post-modal" class="post-modal">
+    <article class="modal-content">
+      <button id="close-modal" class="close-btn" aria-label="Cerrar artículo">✕</button>
+      <div id="modal-body"></div>
+    </article>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Cristian Velasco — Currículum y bitácora técnica.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
